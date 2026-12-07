@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+    h1 {
+        color: darkred;
+        text-shadow: 2px 2px 4px gray;
+    }
+</style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Registration Form</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="form.html">Registration</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+    <h2>Register Here</h2>
+    <form>
+
+    <fieldset>
+        <legend>Personal Information</legend>
+
+<label>Full Name:</label>
+<br>
+<input type="text" name="fullname" placeholder="Enter your name">
+
+<br><br>
+
+<label>Email:</label>
+<br>
+<input type="email" name="email" placeholder="Enter your email">
+
+<br><br>
+
+<label>CNIC:</label>
+<br>
+
+<input type="text"
+       name="cnic"
+       placeholder="12345-1234567-1"
+       pattern="[0-9]{5}-[0-9]{7}-[0-9]"
+       title="Enter CNIC in format 12345-1234567-1"
+       required>
+
+<br><br>
+
+<label>Select Your City:</label>
+<br>
+
+<select name="city" required>
+    <option value="">Choose Your City</option>
+    <option value="Islamabad">Islamabad</option>
+    <option value="Rawalpindi">Rawalpindi</option>
+    <option value="Lahore">Lahore</option>
+    <option value="Karachi">Karachi</option>
+    <option value="Peshawar">Peshawar</option>
+</select>
+
+<br><br>
+
+<label>Upload Profile Picture:</label>
+<br>
+
+<input type="file" name="profile_picture" accept="image/*">
+
+<br><br>
+
+<label>Password:</label>
+<br>
+
+<input type="password"
+       name="password"
+       placeholder="Enter your password"
+       pattern="(?=.*[0-9])(?=.*[A-Z]).{8,}"
+       title="Password must contain at least 8 characters, one uppercase letter and one number"
+       required>
+
+<br><br>
+
+<label>Date of Birth:</label>
+<br>
+
+<input type="date"
+       name="dob"
+       max="2026-12-07"
+       required>
+
+<br><br>
+<br><br>
+<button type="submit">Submit Registration</button>
+
+
+    </fieldset>
+
+</form>
+
+    <p>Welcome to the student registration page.</p>
+
+</body>
+</html>
